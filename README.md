@@ -1,2 +1,2 @@
 Nek za sad pise samo nes rendom za prvi komit
-random shit for testing
+random shit for testing df
